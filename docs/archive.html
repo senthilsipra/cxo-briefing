@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Six-Month Archive | CXO Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <a href="index.html" class="brand-mark">CXO <span>Intelligence</span></a>
+      </div>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" class="">Latest Briefing</a>
+        <a href="archive.html" class="active">Six-Month Archive</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">Intelligence Archive</div>
+      <h1>Six-Month Searchable Briefing Archive</h1>
+      <div class="meta-row">
+        <span>Active briefings: 4</span>
+        <span>Filter by keyword, industry, category or date</span>
+      </div>
+    </section>
+    <div class="filter-bar">
+      <div class="filter-field">
+        <label for="f-query">Search</label>
+        <input id="f-query" type="search" placeholder="Keywords, organisations, events...">
+      </div>
+      <div class="filter-field">
+        <label for="f-industry">Industry</label>
+        <select id="f-industry"><option value="">All industries</option><option value="automotive">automotive</option><option value="banking">banking</option><option value="capital markets">capital markets</option><option value="cloud infrastructure">cloud infrastructure</option><option value="data centres">data centres</option><option value="digital platforms">digital platforms</option><option value="enterprise software">enterprise software</option><option value="financial services">financial services</option><option value="logistics">logistics</option><option value="manufacturing">manufacturing</option><option value="professional services">professional services</option><option value="retail">retail</option><option value="semiconductors">semiconductors</option></select>
+      </div>
+      <div class="filter-field">
+        <label for="f-topic">Category / Topic</label>
+        <select id="f-topic"><option value="">All categories</option><option value="AI assurance">AI assurance</option><option value="AI distribution">AI distribution</option><option value="AI portability">AI portability</option><option value="agent identity">agent identity</option><option value="cloud competition">cloud competition</option><option value="cooling">cooling</option><option value="custom accelerators">custom accelerators</option><option value="data lineage">data lineage</option><option value="data-centre siting">data-centre siting</option><option value="edge inference">edge inference</option><option value="engineering validation">engineering validation</option><option value="export compliance">export compliance</option><option value="export controls">export controls</option><option value="physical AI">physical AI</option><option value="shared memory">shared memory</option><option value="simulation">simulation</option><option value="supplier governance">supplier governance</option><option value="supply-chain verification">supply-chain verification</option><option value="training economics">training economics</option></select>
+      </div>
+      <div class="filter-field">
+        <label for="f-month">Month (YYYY-MM)</label>
+        <input id="f-month" type="text" placeholder="e.g. 2026-12">
+      </div>
+    </div>
+    <div id="archive-results" class="archive-list"></div>
+    <script id="archive-data" type="application/json">[{"date": "2026-12-10", "stem": "2026-12-10", "href": "daily/2026-12-10.html", "industries": ["digital platforms", "retail", "data centres", "automotive", "semiconductors"], "topics": ["AI distribution", "cooling", "engineering validation", "custom accelerators", "export compliance"], "event_ids": ["evt-20261209-uk-cma-meta-whatsapp-agents", "evt-20261209-samsung-modexus-cooling", "evt-20261209-mazda-openai-astra-design", "evt-20261209-broadcom-fy26-q4-ai", "evt-20261203-nvidia-ceo-senate-export-controls"], "summary": "**Research window:** 9 December 08:36:43 to 10 December 08:36:43 IST. The Samsung deal uses the 72-hour exception because the initial US release is dated 8 December and its exact release time was unavailable. **Theme:** Price AI capacity against what the business can actually use, from customers it can reach to racks i"}, {"date": "2026-12-09", "stem": "2026-12-09", "href": "daily/2026-12-09.html", "industries": ["cloud infrastructure", "banking", "retail", "manufacturing", "automotive", "logistics"], "topics": ["cloud competition", "AI portability", "physical AI", "simulation", "export controls"], "event_ids": ["evt-20261208-eu-cloud-dma-gatekeepers", "evt-20261208-niantic-vega", "evt-20261208-tcs-mistral-crash-dynamics", "evt-20261203-nvidia-ceo-senate-export-controls"], "summary": "**Research window:** 8 December 2026 at 10:44:30 through 9 December at 10:44:30 IST. All four developments qualify in the core window. Earlier sources establish the baseline. **Daily theme.** Put explicit acceptance tests on strategic dependencies, from the ability to move a production AI workflow to the evidence requi"}, {"date": "2026-12-08", "stem": "2026-12-08", "href": "daily/2026-12-08.html", "industries": ["banking", "professional services", "capital markets", "semiconductors", "cloud infrastructure"], "topics": ["data lineage", "AI assurance", "training economics", "supply-chain verification"], "event_ids": ["evt-20261207-cba-agentic-data-lineage", "evt-20261207-ltse-long-tail-listing", "evt-20261207-datologyai-series-b", "evt-20261203-nvidia-ceo-senate-export-controls"], "summary": "Research ran from **7 December, 13:40:18 to 8 December, 13:40:18 IST**. All four developments use the core window, including the 7 December release of earlier NVIDIA testimony. **Theme.** Use AI to shorten the path to a business decision, and measure whether its evidence holds up when someone challenges that decision. "}, {"date": "2026-12-06", "stem": "2026-12-06-r02", "href": "daily/2026-12-06-r02.html", "industries": ["enterprise software", "financial services", "semiconductors", "data centres", "manufacturing"], "topics": ["agent identity", "shared memory", "supplier governance", "data-centre siting", "edge inference"], "event_ids": ["evt-20261203-salesforce-agent-identity-memory", "evt-20261203-nvidia-ceo-senate-export-controls", "evt-20261205-data4-marcoussis-sponsorship-evidence", "evt-20261203-openbmb-minicpm5-edge-agents"], "summary": "**Theme.** When an AI decision depends on another agent, supplier or site, fund the checks that demonstrate the hand-off still works when circumstances change. **Window.** 5 December 2026 at 11:54:51 to 6 December 2026 at 11:54:51 IST. This is a second edition for 6 December. Stories 1, 2 and 4 use the 72-hour exceptio"}]</script>
+  </main>
+  <script>
+    document.addEventListener("click", async function (ev) {
+      if (ev.target.closest("[data-print]")) {
+        window.print();
+        return;
+      }
+      var btn = ev.target.closest(".copy-btn");
+      if (!btn) return;
+      var target = document.getElementById(btn.getAttribute("data-copy-target"));
+      if (!target) return;
+      var posts = target.querySelectorAll("pre");
+      var text = posts.length
+        ? Array.from(posts, function (post) { return post.textContent; }).join("\n\n")
+        : target.textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        markCopyResult(btn, "Copied");
+      } catch (error) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        var copied = false;
+        try {
+          copied = document.execCommand("copy");
+        } catch (fallbackError) {
+          copied = false;
+        } finally {
+          ta.remove();
+          btn.focus();
+        }
+        markCopyResult(btn, copied ? "Copied" : "Select text to copy");
+      }
+    });
+    function markCopyResult(btn, message) {
+      if (!btn.dataset.originalLabel) btn.dataset.originalLabel = btn.textContent;
+      btn.textContent = message;
+      clearTimeout(btn.copyTimeout);
+      btn.copyTimeout = setTimeout(function () {
+        btn.textContent = btn.dataset.originalLabel;
+      }, 1600);
+    }
+  </script>
+
+    <script>
+      (function () {
+        var data = JSON.parse(document.getElementById("archive-data").textContent);
+        var qEl = document.getElementById("f-query");
+        var iEl = document.getElementById("f-industry");
+        var tEl = document.getElementById("f-topic");
+        var mEl = document.getElementById("f-month");
+        var out = document.getElementById("archive-results");
+
+        function render() {
+          var q = (qEl.value || "").toLowerCase().trim();
+          var ind = iEl.value;
+          var top = tEl.value;
+          var mon = (mEl.value || "").trim();
+          var filtered = data.filter(function (item) {
+            if (ind && item.industries.indexOf(ind) === -1) return false;
+            if (top && item.topics.indexOf(top) === -1) return false;
+            if (mon && item.date.indexOf(mon) !== 0) return false;
+            if (q) {
+              var hay = (item.date + " " + item.summary + " " + item.industries.join(" ") + " " + item.topics.join(" ") + " " + item.event_ids.join(" ")).toLowerCase();
+              if (hay.indexOf(q) === -1) return false;
+            }
+            return true;
+          });
+          if (!filtered.length) {
+            out.innerHTML = "<p>No briefings match the current filters.</p>";
+            return;
+          }
+          out.innerHTML = filtered.map(function (item) {
+            var pills = item.topics.slice(0, 5).map(function (t) {
+              return '<span class="pill pill-accent">' + esc(t) + '</span>';
+            }).join("");
+            return (
+              '<article class="archive-item">' +
+              '<div class="story-rank">' + esc(item.date) + '</div>' +
+              '<h3><a href="' + esc(item.href) + '">Daily CXO AI Intelligence | ' + esc(item.date) + '</a></h3>' +
+              '<p>' + esc(item.summary) + '</p>' +
+              '<div class="pill-list">' + pills + '</div>' +
+              '</article>'
+            );
+          }).join("");
+        }
+        function esc(s) {
+          return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+        }
+        [qEl, iEl, tEl, mEl].forEach(function (el) { el.addEventListener("input", render); });
+        render();
+      })();
+    </script>
+    
+</body>
+</html>
